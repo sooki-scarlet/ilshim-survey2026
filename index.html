@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 부천시일쉼지원센터 역할·기능 검토 의견조사</title>
+<meta name="claude:search" content="부천시일쉼지원센터의 지난 3년 성과를 그래프로 보여 주고 지역 이해관계자의 의견을 묻는 온라인 설문. 8개 화면을 차례로 넘기며 성과를 읽고 객관식 문항에 답한 뒤 제출한다. 흰 바탕에 초록·보라·노랑 색으로 만든 활동보고형 참여 설문.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 차분한 기관 연차보고 + 참여형 설문
+   IDEA: 한 장씩 넘기는 활동보고서, 각 장 위에 성과, 아래에 질문
+   PICTURE: 장마다 막대·도넛·사다리 도식 하나가 주인공
+   COLOUR and TYPE: 재단 CI 그린·퍼플·옐로우, 흰 바탕, Noto Sans KR
+   LAYOUT: 모바일 한 칼럼, 상단 진행률, 하단 이전·다음 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141316);--soft:light-dark(#f6f4f9,#1f1d24);--line:light-dark(#e4e0ea,#34313c);--ink:light-dark(#1d1b22,#f1eff5);--mute:light-dark(#625e6b,#a9a4b3);--g:#026535;--gl:light-dark(#e3f0e8,#173428);--p:#724598;--pl:light-dark(#efe8f6,#2c2238);--y:#FDCF00;--yl:light-dark(#fff6cc,#3a3214)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.25;text-wrap:balance;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.src{font-size:13px;color:var(--mute);margin:8px 0 0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding-block:10px}
+.logo{height:34px;width:auto;flex:none}
+:root[data-theme=dark] .logo{background:#fff;border-radius:6px;padding:3px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{background:#fff;border-radius:6px;padding:3px}}
+.prog{flex:1;display:flex;flex-direction:column;gap:4px}
+.prog small{font-size:13px;color:var(--mute)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--g);transition:width .3s}
+</style>
+<header class="top"><div class="wrap">
+<img class="logo" alt="부천여성청소년재단 부천시일쉼지원센터" src="data:image/png;base64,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">
+<div class="prog"><small id="stepLabel">1 / 9</small><div class="bar"><i id="barFill" style="width:11%"></i></div></div>
+</div></header>
+
+<style>
+main{padding:22px 0 170px}
+.screen{display:none}.screen.on{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+.kicker{font-size:14px;font-weight:700;color:var(--p);margin:0 0 6px}
+.screen h2{font-size:clamp(26px,5vw,34px);font-weight:900;margin-bottom:12px}
+.lead{color:var(--mute);margin:0 0 18px}
+.panel{background:var(--soft);border-radius:18px;padding:18px;margin:0 0 22px}
+.panel h3{font-size:17px;font-weight:700;margin-bottom:12px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+@media(min-width:620px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tile{background:var(--soft);border-radius:14px;padding:14px}
+.tile b{display:block;font-size:clamp(22px,4.5vw,28px);font-weight:900;color:var(--g);white-space:nowrap}
+.tile span{font-size:13px;color:var(--mute)}
+.qhead{border-top:2px solid var(--ink);padding-top:18px;margin-top:8px;font-size:14px;font-weight:700;color:var(--mute)}
+</style>
+<main class="wrap" id="app">
+
+<section class="screen" data-s="1">
+<p class="kicker">여러분의 의견을 듣습니다</p>
+<h2>감정노동자를 만나 온 5년, 앞으로의 일쉼을 함께 생각해 주세요</h2>
+<p class="lead">부천시일쉼지원센터는 2022년 개소 이후 다양한 분야의 감정노동자를 만나 치유와 회복을 지원하고, 감정노동을 존중하는 지역사회를 만들어 왔습니다. 지난 활동을 돌아보고 2027년 센터의 역할과 사업 방향을 검토하려고 합니다. 최근 성과를 살펴보시고 현장에서 느끼신 점을 알려 주세요.</p>
+<div class="tiles">
+<div class="tile"><b>8~10분</b><span>예상 소요시간</span></div>
+<div class="tile"><b>무기명</b><span>이름·연락처를 묻지 않음</span></div>
+<div class="tile"><b>16문항</b><span>객관식 중심, 서술 1문항 선택</span></div>
+<div class="tile"><b>내부 검토</b><span>사업평가·방향 검토에만 활용</span></div>
+</div>
+<div class="qhead">응답자</div>
+<div data-q="q1"></div><div data-q="q2"></div>
+</section>
+
+<section class="screen" data-s="2">
+<p class="kicker">일쉼지원센터를 어떻게 알고 계신가요?</p>
+<h2>성과를 보시기 전에, 평소 생각을 먼저 여쭙니다</h2>
+<p class="lead">다음 화면부터 센터의 성과자료를 보여 드립니다. 그 전에 지금 알고 계신 그대로 답해 주세요.</p>
+<div data-q="q3"></div><div data-q="q4"></div><div data-q="q5"></div>
+</section>
+
+<style>
+.stack{display:flex;flex-direction:column;gap:12px}
+.srow{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center}
+.srow>span:first-child{font-weight:700;font-size:15px}
+.sbar{display:flex;height:34px;border-radius:8px;overflow:hidden;background:var(--line)}
+.sbar i{display:flex;align-items:center;justify-content:flex-end;padding-right:6px;font-style:normal;font-size:12px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden}
+.tot{grid-column:2;font-size:14px;color:var(--mute);margin-top:-6px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:12px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cG{background:var(--g)}.cP{background:var(--p)}.cY{background:var(--y)}.cY+*,.sbar .cY{color:#3a3000}
+.hb{display:flex;flex-direction:column;gap:8px}
+.hrow{display:grid;grid-template-columns:72px 1fr 58px;gap:8px;align-items:center;font-size:14px}
+.hrow .t{height:16px;background:var(--line);border-radius:5px;overflow:hidden}.hrow .t i{display:block;height:100%;border-radius:5px}
+.hrow b{text-align:right;white-space:nowrap}
+#netBars .hrow{grid-template-columns:1fr 58px;row-gap:2px}#netBars .hrow span{grid-column:1/-1}
+.sum{font-size:14px;font-weight:700;color:var(--g);margin-left:6px;white-space:nowrap}
+.grp2{display:flex;flex-direction:column;gap:16px}.g2h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:15px}.g2h strong{white-space:nowrap}.g2 .t{height:16px;background:var(--line);border-radius:5px;overflow:hidden;margin:6px 0 8px}.g2 .t i{display:block;height:100%;background:var(--p);border-radius:5px}.g2 ul{margin:0;padding-left:18px;font-size:14px;color:var(--mute)}.g2 li{margin:2px 0}
+.two{display:grid;gap:18px}@media(min-width:620px){.two{grid-template-columns:1fr 1fr}}
+.note{background:var(--yl);border-radius:12px;padding:12px 14px;font-size:14px}
+</style>
+<section class="screen" data-s="3">
+<p class="kicker">지난 3년, 누구를 얼마나 만났을까요?</p>
+<h2>예산은 줄었지만, 직접지원은 1만 명 안팎을 지키고 지역과 만나는 활동은 두 배로 늘었습니다</h2>
+<div class="panel">
+<h3>연도별 참여 연인원</h3>
+<div class="stack" id="yearBars"></div>
+<div class="key"><span><i class="cG"></i>치유·회복 직접지원</span><span><i class="cP"></i>인식개선·공동 추진</span><span><i class="cY"></i>센터기능강화</span></div>
+<p class="note" style="margin-top:14px">2026년 사업비 예산은 전년보다 18.5% 줄었습니다. 그런데도 10월까지의 참여 연인원(24,365명)이 이미 2025년 한 해(21,029명)를 넘었습니다.</p>
+<p class="src">사업비 증감은 2025년 1차 추경 사업비(위탁금+자부담)와 2026년 당초 사업비 비교. 자료: 2024·2025 일쉼 성과관리(연말 확정), 2026은 1.1.~10.31. 집계. 일생활·가사 보조금사업 제외.</p>
+</div>
+<div class="tiles">
+<div class="tile"><b>24,365명</b><span>2026 참여 연인원</span></div>
+<div class="tile"><b>22,101명</b><span>2026 참여 실인원</span></div>
+<div class="tile"><b>10,264명</b><span>치유·회복 직접지원</span></div>
+<div class="tile"><b>13,885명</b><span>인식개선·공동 추진</span></div>
+</div>
+<div class="panel">
+<h3>직접지원 영역별(2026, 연인원) <span class="sum">계 10,264명</span></h3>
+<div class="hb" id="directBars"></div>
+</div>
+<div class="panel">
+<h3>인식개선·공동 추진(2026, 연인원) <span class="sum">계 13,885명</span></h3>
+<div class="grp2">
+<div class="g2"><div class="g2h"><b>감정노동존중 부천다움·존중시민 확산</b><strong>7,120명</strong></div><div class="t"><i style="width:100%"></i></div>
+<ul><li>감정노동존중주간: 참여기관 32곳, 포럼·기념식과 주간 운영(2025년 전국 첫 운영에 이은 2년째)</li><li>존중시민 확산: 존중시민 감사장 전달, 현장 캠페인, 「존중시민의 하루」 만화·자가진단 참여 콘텐츠</li><li>「부천다움」 확산 캠페인·설명회, 지역 기관과의 공동 추진 회의·워크숍</li></ul></div>
+<div class="g2"><div class="g2h"><b>감정돌봄·여성노동 인식개선</b><strong>6,765명</strong></div><div class="t"><i style="width:95%"></i></div>
+<ul><li>3.8 세계여성의 날 '축하해 3.8, 응원해 여성노동' 지역 공동캠페인(4,906명)</li><li>국제가사노동자의 날 캠페인과 전시「손이야기, 삶이야기」</li><li>감정돌봄 노동존중 시상식·토크쇼: 가사관리사·산후신생아관리사·아이돌봄사 등 10명 공로상</li></ul></div>
+</div>
+<p class="src">국제가사노동자의 날 행사 참여 1,021명. 자료: 2026 일쉼 성과관리(10.31. 기준), 2026 활동보고.</p>
+</div>
+<div class="panel">
+<h3>2026 예산 투입 비율과 참여 비율: 예산은 직접지원에, 참여는 지역으로 넓게</h3>
+<div class="stack">
+<div class="srow"><span>사업비</span><div class="sbar"><i class="cG" style="width:83.3%">직접지원 83.3%</i><i class="cP" style="width:14.4%"></i><i class="cY" style="width:2.3%"></i></div></div><div class="tot">인식개선·공동 추진 14.4% · 센터기능강화 2.3%</div>
+<div class="srow"><span>참여자</span><div class="sbar"><i class="cG" style="width:42.1%">직접지원 42.1%</i><i class="cP" style="width:57%">57.0%</i><i class="cY" style="width:.9%"></i></div></div><div class="tot">인식개선·공동 추진 57.0% · 센터기능강화 0.9%</div>
+</div>
+<p class="note" style="margin-top:14px">사업비 비율은 10.31. 기준 집행 자료로 낸 값입니다. 위탁금 사업비의 95.2%를 치유·회복 직접지원에 투입해 10,264명을 지원했고, 인식개선·공동 추진 예산의 86%는 자부담이며, 지역 기관과 비용과 역할을 나눠 운영했습니다.</p>
+<p class="src">자료: 2026 연간 사업 및 운영계획서, 2026.10.31. 기준 사업비 집행 자료.</p>
+</div>
+</section>
+
+<style>
+.eff{display:grid;gap:10px}@media(min-width:620px){.eff{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ecard{background:var(--soft);border-radius:16px;padding:16px;border-top:5px solid var(--g)}
+.ecard:nth-child(2){border-color:var(--p)}.ecard:nth-child(3){border-color:var(--y)}
+.ecard small{font-size:14px;font-weight:700}
+.ecard b{display:block;font-size:clamp(30px,7vw,40px);font-weight:900;line-height:1.1;margin:6px 0}
+.ecard p{margin:0;font-size:14px;color:var(--mute)}
+.grp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end;height:190px;padding-top:10px}
+.gcol{display:flex;flex-direction:column;align-items:center;gap:6px;height:100%}
+.gbars{flex:1;display:flex;gap:5px;align-items:flex-end;width:100%;justify-content:center}
+.gbars i{width:22%;max-width:30px;border-radius:5px 5px 0 0;position:relative}
+.gbars i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;white-space:nowrap;color:var(--ink)}
+.gcol>b{font-size:14px}
+.quotes{display:grid;gap:10px}
+.quotes blockquote{margin:0;background:var(--bg);border-left:4px solid var(--p);border-radius:0 12px 12px 0;padding:10px 14px;font-size:15px}
+.quotes cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+</style>
+<section class="screen" data-s="4">
+<p class="kicker">감정노동자의 일상에 어떤 변화가 있었을까요?</p>
+<h2>참여 전보다 증상은 줄고, 몸과 마음은 회복됐습니다</h2>
+<div class="eff" style="margin-bottom:22px">
+<div class="ecard"><small>치유상담</small><b>29.91%</b><p>증상 점수 감소. 종결자 46명 중 41명 호전</p></div>
+<div class="ecard"><small>회복지원 '따뜻한 돌봄'</small><b>21.59%</b><p>효과성 향상(응답 357명). 20대 이하 36.51%</p></div>
+<div class="ecard"><small>증진지원 정기강좌</small><b>39.58%</b><p>몸 상태 개선, 10점 척도 5.79→8.08. 30대 65.62%</p></div>
+</div>
+<div class="panel">
+<h3>만족도 3년 추이(5점 만점)</h3>
+<div class="grp" id="satChart"></div>
+<div class="key"><span><i class="cG"></i>2024</span><span><i class="cP"></i>2025</span><span><i class="cY"></i>2026</span></div>
+<p class="src">2024년은 100점 척도를 5점으로 환산. 효과성 지표는 해마다 측정 방식이 달라 2026년 값만 표시함. 자료: 일쉼 성과관리 KPI, 2026 활동보고(11월 응답 기준).</p>
+</div>
+<div class="panel">
+<h3>기대보다 더 큰 도움</h3>
+<p style="margin:0 0 12px">'참여 전 기대'보다 '도움이 됨' 점수가 개인상담은 0.59점, 회복지원은 0.39점 높았습니다. 회복지원에서 기대가 '보통 이하'였던 91명 가운데 75.82%가 '매우 도움이 됐다'고 답했습니다.</p>
+<div class="quotes">
+<blockquote>누구에게도 말할 수 없었던 고민, 나의 상황을 이야기할 수 있어서 좋았습니다.<cite>치유상담 참여자</cite></blockquote>
+<blockquote>하루 중 쉴 수 있는 시간이 없는데, 프로그램 자체가 쉼이 되어 좋았어요.<cite>회복지원 참여자</cite></blockquote>
+<blockquote>몸이 건강해지니 일할 때 좀 더 집중하고 효율도 높아졌어요.<cite>증진지원 참여자</cite></blockquote>
+</div>
+<p class="src">상담은 비밀보장이 원칙이라 사례 대신 효과성과 만족도로 보고합니다. 후기는 2026 만족도 조사 자유의견에서 발췌.</p>
+</div>
+<div class="qhead">평가</div>
+<div data-q="q6"></div><div data-q="q7"></div>
+</section>
+
+<style>
+.ladder{display:flex;flex-direction:column;gap:6px}
+.rung{display:grid;grid-template-columns:118px 1fr;gap:12px;background:var(--bg);border-radius:12px;padding:10px 14px;font-size:14px}
+.rung b{color:var(--p)}
+.rung.me{background:var(--g);color:#fff}.rung.me b{color:var(--y)}
+.arrow{text-align:center;color:var(--mute);font-size:12px;line-height:1}
+.donuts{display:flex;gap:18px;flex-wrap:wrap}
+.donut{display:flex;align-items:center;gap:12px}
+.ring{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;flex:none}
+.ring b{width:66px;height:66px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:17px;font-weight:900}
+.scores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.scores div{background:var(--bg);border-radius:12px;padding:10px 4px}
+.scores b{display:block;font-size:26px;font-weight:900;color:var(--g)}
+.scores span{font-size:12px;color:var(--mute)}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.acts div{background:var(--bg);border-radius:12px;padding:12px}
+.acts b{display:block;font-size:22px;font-weight:900;color:var(--p)}
+.acts span{font-size:13px}
+</style>
+<section class="screen" data-s="5">
+<p class="kicker">감정노동자 지원과 여성노동</p>
+<h2>여성의 참여가 많은 감정·돌봄노동을 지역의 성평등 의제로 다뤄 왔습니다</h2>
+<div class="panel">
+<h3>정책 속 일쉼의 자리</h3>
+<div class="ladder">
+<div class="rung"><b>국가</b><span>양성평등기본법 제26조(일·가정 양립 지원)가 설립 근거</span></div><div class="arrow">▼</div>
+<div class="rung"><b>부천시 여성정책</b><span>'감정노동 존중도시 구축'과 '일·쉼 지원센터 운영'이 추진과제에 포함</span></div><div class="arrow">▼</div>
+<div class="rung"><b>여성친화도시 3기</b><span>일하는 부천에 '부천다움', 건강한 부천에 '일쉼지원센터 운영'이 여성친화사업으로 등재(2026~2030)</span></div><div class="arrow">▼</div>
+<div class="rung me"><b>일쉼지원센터</b><span>감정노동자의 치유·회복과 감정·돌봄노동 존중을 지역에서 실행</span></div>
+</div>
+</div>
+<div class="panel">
+<h3>누구를 만났나(2026 직접지원 참여자)</h3>
+<div class="donuts">
+<div class="donut"><div class="ring" style="background:conic-gradient(var(--p) 0 82.8%,var(--line) 0)"><b>82.8%</b></div><span>여성</span></div>
+<div class="donut"><div class="ring" style="background:conic-gradient(var(--g) 0 96%,var(--line) 0)"><b>96.0%</b></div><span>감정노동자</span></div>
+</div>
+<h3 style="margin-top:18px">참여자 직종(직종 확인자 기준)</h3>
+<div class="hb" id="jobBars"></div>
+<p class="src">자료: 2026 일쉼 성과관리(10.31. 기준), 센터 질의 답변 자료(직종).</p>
+</div>
+<div class="panel">
+<h3>2025 여성친화사업 전문가 평가 「일·쉼 지원센터 운영」(5점 만점)</h3>
+<div class="scores"><div><b>5</b><span>방향·목표</span></div><div><b>5</b><span>성별화된 요구</span></div><div><b>4</b><span>독창성·특화</span></div><div><b>5</b><span>성과도출</span></div></div>
+<p class="src">평가 의견: 돌봄의 사회적 분담을 다루는 사업으로 성평등한 부천 조성에 기여한다고 평가함.</p>
+</div>
+<div class="panel">
+<h3>지역과 함께한 활동(2026)</h3>
+<div class="acts">
+<div><b>4,906명</b><span>3.8 세계여성의 날 '응원해 여성노동' 공동캠페인</span></div>
+<div><b>1,021명</b><span>국제가사노동자의 날 시상식·토크쇼, 전시「손이야기, 삶이야기」</span></div>
+<div><b>32곳</b><span>감정노동존중주간 참여기관(2025년 28곳)</span></div>
+<div><b>26건</b><span>업무협약(2022~2026, 28개 기관)</span></div>
+</div>
+<p class="src">'부천다움'과 '존중시민'이라는 시민상을 만들었고, 성평등노동부천네트워크와 함께 활동함. 자료: 2026 활동보고, 2027 사업운영계획서.</p>
+</div>
+<div class="qhead">여성정책</div>
+<div data-q="q8"></div><div data-q="q9"></div>
+</section>
+
+<style>
+details.ex{background:var(--soft);border-radius:12px;padding:10px 14px;margin:0 0 18px;font-size:14px}
+details.ex summary{cursor:pointer;font-weight:700;min-height:28px}
+details.ex dl{display:grid;grid-template-columns:76px 1fr;gap:4px 10px;margin:10px 0 0}
+details.ex dt{font-weight:700}details.ex dd{margin:0;color:var(--mute)}
+</style>
+<section class="screen" data-s="6">
+<p class="kicker">변화하는 노동환경, 주목해야 할 노동자</p>
+<h2>누구를 더 지원하고, 누구에게 새롭게 다가가야 할까요?</h2>
+<p class="lead">산업구조와 디지털 기술, 인구구조가 바뀌면서 사람을 응대하고 돌보는 방식도 달라지고 있습니다. 같은 직종에서도 고용형태, 일하는 장소, 업무 방식에 따라 겪는 어려움이 다릅니다. 위의 부천 변화를 참고해, 더 지원해야 할 노동자와 새롭게 다가가야 할 노동자를 여쭙니다.</p>
+<style>
+.chg{display:grid;gap:14px}@media(min-width:620px){.chg{grid-template-columns:1fr 1fr}}
+.chg>div{background:var(--bg);border-radius:14px;padding:14px}
+.chg h4{margin:0 0 4px;font-size:15px}.chg .big{font-size:26px;font-weight:900;color:var(--p);margin:0}
+.mini{display:flex;gap:8px;align-items:flex-end;height:90px;margin-top:8px}
+.mini div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:12px;gap:3px}
+.mini i{display:block;width:70%;max-width:40px;background:var(--p);border-radius:5px 5px 0 0}
+.div{display:flex;flex-direction:column;gap:6px;margin-top:8px;font-size:13px}
+.div .r{display:grid;grid-template-columns:96px 1fr 1fr 52px;align-items:center;gap:4px}
+.div .neg{display:flex;justify-content:flex-end}.div .neg i{height:12px;background:var(--line);border-radius:4px 0 0 4px}
+.div .pos i{display:block;height:12px;background:var(--g);border-radius:0 4px 4px 0}
+.div b{text-align:right;white-space:nowrap}
+</style>
+<div class="panel">
+<h3>부천에서 달라지고 있는 일과 사람</h3>
+<div class="chg">
+<div><h4>65세 이상 여성 고용률</h4><p class="big">15.4% → 25.7%</p><div class="mini" id="m1"></div><p class="src">장년·고령 여성이 아이돌봄·가사·요양 등 돌봄노동으로 많이 들어오고 있음.</p></div>
+<div><h4>30~49세 여성 고용률</h4><p class="big">64.8% → 67.1%</p><div class="mini" id="m2"></div><p class="src">출산·육아기에도 일을 이어 가는 여성이 늘어, 일과 돌봄을 함께 하는 노동자가 많아짐.</p></div>
+<div><h4>직업별 취업자 증감(2019→2024 상반기)</h4><div class="div" id="m3"></div><p class="src">사무·기계조작은 줄고 단순노무(시설·청소·경비 등)와 서비스·판매는 늘었음.</p></div>
+<div><h4>감정노동 관련 직업 종사자</h4><p class="big">약 40%</p><p style="margin:4px 0 0;font-size:14px">부천 취업자 421천 명 가운데 약 169천 명. 비대면·플랫폼 응대가 늘며 익명 민원도 복잡해지고 있음.</p></div>
+</div>
+<p class="src">자료: 통계청 「지역별고용조사」(여성 연령별 고용률 2019·2023·2025 상반기, 직업별 취업자 2024 상반기), 2025·2026 센터 연간 사업 및 운영계획서 지역환경 분석.</p>
+</div>
+<p class="lead" style="font-size:14px">참고로, 센터가 만난 직접지원 참여자는 돌봄·지원 44%, 행정·민원 30%, 현장·시설 11%, 교육 10%, 고객응대·전문서비스 5% 순입니다(2026, 직종 확인자 기준).</p>
+<div data-q="q10"></div><div data-q="q11"></div>
+</section>
+
+<section class="screen" data-s="7">
+<p class="kicker">2027년, 일쉼지원센터가 나아갈 방향</p>
+<h2>앞으로 무엇을 더 해야 할까요?</h2>
+<p class="lead">첫 질문은 앞에서 답하신 '현재 역할'과 같은 선택지입니다. 지금의 역할과 앞으로 강화할 역할을 비교해 보려는 것입니다.</p>
+<div data-q="q12"></div><div data-q="q13"></div><div data-q="q14"></div>
+</section>
+
+<section class="screen" data-s="8">
+<p class="kicker">함께 만들어 갈 일쉼지원센터</p>
+<h2>함께할 수 있는 일을 알려 주세요</h2>
+<div data-q="q15"></div><div data-q="q16"></div>
+</section>
+
+<style>
+.review{display:flex;flex-direction:column;gap:10px}
+.review div{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:14px}
+.review b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.review a{font-size:13px;color:var(--p)}
+.done{text-align:center;padding:40px 0}
+.done b{font-size:28px;font-weight:900;display:block;margin-bottom:10px}
+pre.json{background:var(--soft);border-radius:12px;padding:12px;font-size:12px;white-space:pre-wrap;word-break:break-all;max-height:260px;overflow:auto;text-align:left}
+</style>
+<section class="screen" data-s="9">
+<p class="kicker">제출 전 확인</p>
+<h2>응답을 확인해 주세요</h2>
+<p class="lead">고칠 문항이 있으면 '수정'을 눌러 해당 화면으로 돌아가세요.</p>
+<div class="review" id="review"></div>
+</section>
+
+<section class="screen" data-s="10">
+<div class="done"><b>응답해 주셔서 고맙습니다</b>
+<p>지난 5년의 활동을 함께 돌아봐 주셨습니다. 보내 주신 의견은 2027년 센터의 역할과 사업 방향을 검토하는 데 쓰겠습니다.</p>
+<div id="previewBox"></div></div>
+</section>
+</main>
+
+<style>
+.q{margin:0 0 26px}
+.q legend{font-size:18px;font-weight:700;margin-bottom:4px;padding:0}
+.q fieldset{border:0;margin:0;padding:0}
+.hint{font-size:13px;color:var(--p);font-weight:700;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-size:16px;background:var(--bg)}
+.opt input{width:20px;height:20px;accent-color:var(--g);flex:none;margin:0}
+.opt:has(input:checked){border-color:var(--g);background:var(--gl)}
+.opt:has(input:disabled){opacity:.45;cursor:not-allowed}
+.og{margin:8px 0 0;font-size:14px;font-weight:700;color:var(--g)}
+.etc{margin:6px 0 0 30px;display:none}.etc.on{display:block}
+input[type=text],textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:130px}
+.sc{background:var(--soft);border-radius:12px;padding:12px;margin-bottom:8px}
+.sc p{margin:0 0 8px;font-size:15px;font-weight:500}
+.scb{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) minmax(0,1.6fr);gap:4px}
+.scb label{display:grid;place-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);cursor:pointer;font-size:14px;font-weight:700;text-align:center;line-height:1.15}
+.scb label:has(input:checked){background:var(--p);border-color:var(--p);color:#fff}
+.scb input{position:absolute;opacity:0;width:1px;height:1px}
+.sclegend{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:0 0 8px}
+.err{color:#c0392b;font-size:14px;font-weight:700;margin:6px 0 0;display:none}.err.on{display:block}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);z-index:5}
+.nav .wrap{display:flex;gap:10px;padding-block:12px}
+.nav button{flex:1;min-height:50px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-size:16px;font-weight:700;cursor:pointer}
+.nav button.go{background:var(--g);border-color:var(--g);color:#fff;flex:2}
+.nav button:disabled{opacity:.4;cursor:default}
+.navmsg{margin:0;padding:8px 18px 0;text-align:center;font-size:14px;font-weight:700;color:#c0392b;display:none}.navmsg.on{display:block}
+.q{scroll-margin-top:80px}
+@media print{.top,.nav,.err{display:none!important}.screen{display:block!important;page-break-after:always}main{padding:0}body{font-size:13px}.panel,.tile,.ecard{break-inside:avoid}}
+</style>
+<nav class="nav"><p id="navMsg" class="navmsg" role="alert"></p><div class="wrap"><button id="prev" type="button">이전</button><button id="next" class="go" type="button">다음</button></div></nav>
+
+<script>
+{
+/* 응답을 받을 구글 Apps Script 웹 앱 주소. 비어 있으면 미리보기로 작동함 */
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbyL3FaSET8MKzK_Hai3LEvaQ3-qFJb-E7J3jsReCReTwnjiEMqQp_uONQj9FRH8wtXb/exec";
+
+const ROLE=["심리상담과 치유·회복 지원","신체·정신 건강증진","쉼과 소통 공간 제공","노동자 간 교류와 자조모임 지원","감정노동 존중문화와 시민 인식개선","여성노동·돌봄노동의 발굴과 가시화","성평등한 노동환경과 조직문화 조성","지역 기관·단체 네트워크와 공동사업","감정노동 실태조사와 정책 의제 발굴","잘 모르겠다"];
+const Q={
+q1:{t:"주로 활동하는 영역은 어디입니까?",type:"one",o:["여성단체·여성정책","노동단체·노동정책","노동조합·당사자 조직","돌봄·사회서비스 기관·단체","시민사회·마을공동체","감정노동자가 일하는 기관·사업장","부천시","부천여성청소년재단","기타"]},
+q2:{t:"소속 기관·단체는 센터와 어떤 관계입니까?",type:"multi",o:["서비스 이용","공동사업 추진","협약기관","협력사업 추진","인식개선 캠페인 공동 추진","사업대상자 발굴·지원","공통사업 운영","정책·행정 지원","해당 없음"],ex:[8]},
+q3:{t:"평소 센터를 어느 정도 알고 계셨습니까?",type:"one",o:["사업 내용과 운영 방향을 잘 알았다","주요 사업을 알았다","기관명과 대략적인 역할을 알았다","이름만 들어 보았다","잘 몰랐다"]},
+q4:{t:"일쉼지원센터는 어떤 기관이라고 생각하십니까?",type:"one",o:["감정노동자를 지원하는 전문기관","일하는 노동자 전반을 지원하는 기관","여성·성평등 정책을 실행하는 기관","일하는 시민의 쉼과 회복을 위한 공간","지역의 감정노동 존중문화를 만드는 기관","잘 모르겠다","기타"]},
+q5:{t:"센터가 지금 주로 하고 있는 역할은 무엇이라고 보십니까?",type:"multi",max:4,o:ROLE,ex:[9]},
+q6:{t:"센터의 활동이 다음 영역에 얼마나 기여했다고 보십니까?",type:"scale",items:["감정노동자의 심리적 치유와 회복","신체 건강과 쉴 권리 지원","지원서비스 접근성 향상","다양한 직종의 감정노동자 발굴·지원","감정노동 존중문화 확산","지역사회 협력과 공동실천 확대","투입된 예산에 걸맞은 성과"]},
+q7:{t:"센터 사업에서 보완이 필요한 부분은 무엇입니까?",type:"multi",max:3,o:["지원 대상의 다양성","서비스 이용 접근성","프로그램 전문성","현장으로 찾아가는 지원","권익보호와 예방적 지원","실태 파악과 정책 제안","지역사회 홍보와 인지도","유관기관과의 협력·역할 분담","사업량 확대","지원의 지역 확산","이용자 응대·안전관리를 위한 대응 인력","판단하기 어려움"],ex:[11]},
+q8:{t:"센터의 활동이 다음에 얼마나 기여했다고 보십니까?",type:"scale",items:["감정돌봄노동자의 건강권과 쉴 권리","감정돌봄노동의 가시화","가사·돌봄노동의 전문성과 가치 인식","성평등한 노동문화 조성","지역 여성노동 의제 발굴과 협력체계"]},
+q9:{t:"지역의 성평등한 노동과 감정노동자 지원에서 센터가 맡아야 할 역할은 무엇입니까?",type:"multi",max:3,o:["감정·돌봄노동자의 건강과 회복 지원","성별을 고려한 감정노동 직종의 노동환경 실태 파악","감정·돌봄노동의 기록과 가시화","감정노동자를 존중하는 성평등한 지역 문화 조성","감정노동 당사자의 참여와 관계망","지역 기관과 감정노동 공동사업","산업 변화에 따른 새로운 감정노동 의제 발굴","잘 모르겠다"],ex:[7]},
+q10:{t:"감정노동자 가운데 집중적인 지원이 필요하다고 생각하는 직종을 자유롭게 적어 주세요.",type:"text",opt:true,ph:"예: 직종 이름과 그렇게 생각하는 이유"},
+q11:{t:"산업·노동환경과 인구구조가 바뀌면서 새롭게 관심을 갖고 다가가야 할 감정·정서노동자는 누구라고 보십니까?",type:"multi",g:{0:"산업·기술 변화",4:"고용·노동환경 변화",6:"인구구조 변화"},o:["플랫폼·앱으로 일하는 노동자","전화·채팅 등 비대면 응대 노동자","AI·자동화와 함께 일하는 노동자","별점·리뷰·알고리즘으로 평가받는 노동자","특수고용·프리랜서·간접고용 노동자","가구방문·이동하며 혼자 일하는 노동자","일하는 1인가구","일터에 처음 들어선 청년 노동자","중장년·고령 여성 노동자","일과 가족돌봄을 함께 하는 노동자","이주노동자","기타"]},
+q12:{t:"앞으로 센터가 더 강화해야 할 역할은 무엇입니까?",type:"multi",max:4,o:ROLE,ex:[9]},
+q13:{t:"앞으로 새롭게 더 관심을 가져야 할 감정노동·정서노동의 문제는 무엇이라고 생각하십니까?",type:"multi",max:3,o:["악성 민원·폭언 등 고객·민원인에 의한 권익침해","동료·관리자와의 관계에서 생기는 정서적 소진","일터에서의 고립과 외로움","혼자 응대하는 노동의 불안과 안전","일터에 처음 들어선 사람의 관계·적응 스트레스","나이 들어서도 감정노동을 이어 가는 데 따른 건강 부담","일과 가족돌봄을 함께 하며 쌓이는 정서적 소진","AI·디지털 전환으로 더 복잡해진 응대","별점·리뷰·알고리즘 평가가 주는 정서적 압박","기타"]},
+q14:{t:"더 적극적으로 쓸 사업 방식은 무엇입니까?",type:"multi",max:2,o:["센터 안 전문상담과 회복 프로그램","일터로 찾아가는 지원","직종별 맞춤 프로그램","동료 모임과 관계망","사업주·관리자 교육과 조직문화 개선","시민참여 캠페인","지역기관 공동사업","실태조사와 정책 제안","온라인·디지털 지원"]},
+q15:{t:"소속 기관·단체가 센터와 함께할 수 있는 방식은 무엇입니까?",type:"multi",o:["구성원의 서비스 이용 연계","일터 방문 상담·교육 공동 운영","캠페인·행사 공동 추진","실태조사·정책 제안 협력","공간·자원 공유","협약 체결·갱신","현재로서는 어렵다"],ex:[6]},
+q16:{t:"센터의 지역사회 활동에 대한 소감과 평가, 바라는 점을 자유롭게 남겨 주세요.",type:"text",opt:true,ph:"좋았던 점, 아쉬웠던 점, 새로 시작하거나 이어 갔으면 하는 일, 함께 하고 싶은 사업 등"}
+};
+const SCALE=["1","2","3","4","5","판단<br>어려움"];
+const N=10, total=9;
+let cur=1, A={};
+try{A=JSON.parse(localStorage.getItem("ilshim27c")||"{}")}catch(e){A={}}
+const save=()=>{try{localStorage.setItem("ilshim27c",JSON.stringify(A))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=["①","②","③","④","⑤","⑥","⑦","⑧","⑨","⑩","⑪","⑫","⑬"];
+
+function renderQ(id){
+  const q=Q[id], n=id.slice(1);
+  let h=`<div class="q" id="box-${id}"><fieldset><legend>Q${n}. ${q.t}</legend>`;
+  if(q.type==="one")h+=`<p class="hint">하나만 선택</p>`;
+  if(q.type==="multi")h+=`<p class="hint">${q.max?`최대 ${q.max}개 선택`:"해당하는 것 모두 선택"}</p>`;
+  if(q.type==="scale")h+=`<p class="hint">항목마다 하나씩 · 1 전혀 기여하지 않음 ~ 5 매우 기여함</p>`;
+  if(q.type==="text")h+=`<p class="hint">선택 응답</p><textarea id="${id}" maxlength="1500" placeholder="${q.ph||""}"></textarea>`;
+  if(q.type==="one"||q.type==="multi"){
+    h+=`<div class="opts">`+q.o.map((o,i)=>(q.g&&q.g[i]!=null?`<p class="og">${q.g[i]}</p>`:"")+`<label class="opt"><input type="${q.type==="one"?"radio":"checkbox"}" name="${id}" value="${i+1}">${num[i]} ${o}</label>`+(o==="기타"?`<div class="etc" id="${id}_etcbox"><input type="text" id="${id}_etc" maxlength="100" placeholder="기타 내용"></div>`:"")).join("")+`</div>`;
+  }
+  if(q.type==="scale"){
+    h+=q.items.map((it,k)=>`<div class="sc"><p>${k+1}. ${it}</p><div class="scb">`+SCALE.map((s,v)=>`<label><input type="radio" name="${id}_${k+1}" value="${v<5?v+1:0}">${s}</label>`).join("")+`</div></div>`).join("");
+  }
+  return h+`</fieldset><p class="err" id="err-${id}">응답해 주세요.</p></div>`;
+}
+document.querySelectorAll("[data-q]").forEach(el=>{el.outerHTML=renderQ(el.dataset.q)});
+
+function restore(){
+  for(const id in Q){const q=Q[id],v=A[id];
+    if(q.type==="text"){const t=document.getElementById(id);if(t&&v)t.value=v;continue}
+    if(q.type==="scale"){q.items.forEach((_,k)=>{const x=A[id+"_"+(k+1)];if(x!=null){const r=document.querySelector(`input[name="${id}_${k+1}"][value="${x}"]`);if(r)r.checked=true}});continue}
+    if(v)String(v).split(",").forEach(c=>{const r=document.querySelector(`input[name="${id}"][value="${c}"]`);if(r)r.checked=true});
+    const e=document.getElementById(id+"_etc");if(e&&A[id+"_etc"])e.value=A[id+"_etc"];
+    sync(id);
+  }
+}
+function sync(id){
+  const q=Q[id];if(q.type!=="one"&&q.type!=="multi")return;
+  const boxes=[...document.querySelectorAll(`input[name="${id}"]`)];
+  const on=boxes.filter(b=>b.checked);
+  if(q.type==="multi"){
+    const exOn=q.ex&&on.some(b=>q.ex.includes(+b.value-1));
+    boxes.forEach(b=>{const isEx=q.ex&&q.ex.includes(+b.value-1);
+      b.disabled=!b.checked&&((q.max&&on.length>=q.max)||(exOn&&!isEx)||(!exOn&&isEx&&on.length>0))});
+  }
+  const ei=q.o.indexOf("기타");
+  if(ei>-1){const box=document.getElementById(id+"_etcbox");box.classList.toggle("on",on.some(b=>+b.value===ei+1))}
+  A[id]=on.map(b=>b.value).join(",");
+}
+document.getElementById("app").addEventListener("change",e=>{
+  const t=e.target;if(!t.name&&!t.id)return;
+  if(t.type==="radio"&&/_\d+$/.test(t.name)){A[t.name]=t.value}
+  else if(t.name&&Q[t.name])sync(t.name);
+  document.querySelectorAll(".err.on").forEach(x=>x.classList.remove("on"));document.getElementById("navMsg").classList.remove("on");
+  save();
+});
+document.getElementById("app").addEventListener("input",e=>{
+  const t=e.target;if(t.tagName==="TEXTAREA"||/_etc$/.test(t.id)){A[t.id]=t.value.trim();save()}
+});
+
+function answered(id){
+  const q=Q[id];if(q.opt)return true;
+  if(q.type==="scale")return q.items.every((_,k)=>A[id+"_"+(k+1)]!=null);
+  return !!A[id];
+}
+function check(s){
+  const ids=[...document.querySelectorAll(`.screen[data-s="${s}"] .q`)].map(b=>b.id.slice(4));
+  const miss=ids.filter(id=>!answered(id));
+  miss.forEach(id=>document.getElementById("err-"+id).classList.add("on"));
+  const m=document.getElementById("navMsg");
+  if(miss.length){m.textContent="아직 답하지 않은 문항이 있습니다: "+miss.map(id=>"Q"+id.slice(1)).join(", ");m.classList.add("on");document.getElementById("box-"+miss[0]).scrollIntoView({behavior:"smooth",block:"start"})}else m.classList.remove("on");
+  return !miss.length;
+}
+function label(id){
+  const q=Q[id];
+  if(q.type==="text")return A[id]?esc(A[id]):"(응답 없음)";
+  if(q.type==="scale")return q.items.map((it,k)=>{const v=A[id+"_"+(k+1)];return esc(it)+" "+(v==="0"?"판단 어려움":v)}).join(" · ");
+  let s=String(A[id]||"").split(",").filter(Boolean).map(c=>esc(q.o[c-1])).join(", ");
+  if(A[id+"_etc"])s+=" ("+esc(A[id+"_etc"])+")";
+  return s;
+}
+function review(){
+  const scr={q1:1,q2:1,q3:2,q4:2,q5:2,q6:4,q7:4,q8:5,q9:5,q10:6,q11:6,q12:7,q13:7,q14:7,q15:8,q16:8};
+  document.getElementById("review").innerHTML=Object.keys(Q).map(id=>`<div><b>Q${id.slice(1)}. ${Q[id].t}</b>${label(id)} <a href="#" data-go="${scr[id]}">수정</a></div>`).join("");
+}
+document.getElementById("review").addEventListener("click",e=>{const g=e.target.dataset.go;if(g){e.preventDefault();show(+g)}});
+
+function row(){
+  const r={ts:new Date().toLocaleString("sv-SE",{timeZone:"Asia/Seoul"})};
+  for(const id in Q){const q=Q[id];
+    if(q.type==="scale")q.items.forEach((_,k)=>r[id+"_"+(k+1)]=A[id+"_"+(k+1)]??"");
+    else r[id]=A[id]||"";
+    if(q.o&&q.o.includes("기타"))r[id+"_etc"]=A[id+"_etc"]||"";
+  }
+  return r;
+}
+async function submit(){
+  const r=row(), btn=document.getElementById("next");
+  btn.disabled=true;btn.textContent="보내는 중";
+  if(ENDPOINT){
+    const body=JSON.stringify(r);let ok=false;
+    try{await fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body});ok=true}catch(e){}
+    if(!ok){try{ok=navigator.sendBeacon(ENDPOINT,new Blob([body],{type:"text/plain;charset=utf-8"}))}catch(e){}}
+    if(!ok){btn.disabled=false;btn.textContent="제출";const rv=document.getElementById("review");rv.querySelectorAll(".sendErr").forEach(x=>x.remove());rv.insertAdjacentHTML("afterbegin",'<div class="sendErr" style="background:#fde2e1"><b>전송 실패</b>인터넷 연결을 확인하거나, 크롬·엣지 등 일반 브라우저에서 다시 열어 제출해 주세요.</div>');return}
+  }else{
+    document.getElementById("previewBox").innerHTML='<p class="src">미리보기 모드: 시트 주소가 아직 없어 아래 내용이 저장되지 않았습니다.</p><pre class="json"></pre>';
+    document.querySelector("#previewBox pre").textContent=JSON.stringify(r,null,1);
+  }
+  try{localStorage.removeItem("ilshim27c")}catch(e){}
+  show(10);
+}
+
+const prev=document.getElementById("prev"),next=document.getElementById("next");
+function show(s){
+  cur=s;
+  document.querySelectorAll(".screen").forEach(x=>x.classList.toggle("on",+x.dataset.s===s));
+  const st=Math.min(s,total);
+  document.getElementById("stepLabel").textContent=s>total?"제출 완료":`${st} / ${total}`;
+  document.getElementById("barFill").style.width=(s>total?100:st/total*100)+"%";
+  prev.disabled=s===1||s>total;
+  next.textContent=s===total?"제출":s===total-1?"응답 확인":"다음";
+  next.disabled=false;
+  document.querySelector(".nav").style.display=s>total?"none":"";
+  if(s===total)review();
+  window.scrollTo({top:0});
+}
+prev.addEventListener("click",()=>{if(cur>1)show(cur-1)});
+next.addEventListener("click",()=>{if(cur===total){submit();return}if(check(cur))show(cur+1)});
+document.addEventListener("keydown",e=>{if(e.target.matches("input,textarea"))return;if(e.key==="ArrowRight")next.click();if(e.key==="ArrowLeft")prev.click()});
+
+/* 그래프 */
+const fmt=n=>n.toLocaleString("ko-KR");
+const years=[["2024",9846,6837,90],["2025",10777,10009,243],["2026",10264,13885,216]];
+const maxY=Math.max(...years.map(y=>y[1]+y[2]+y[3]));
+document.getElementById("yearBars").innerHTML=years.map(([y,a,b,c])=>{const t=a+b+c,w=t/maxY*100;
+  return `<div class="srow"><span>${y}</span><div class="sbar" style="width:${w}%;background:none"><i class="cG" style="width:${a/t*100}%">${fmt(a)}</i><i class="cP" style="width:${b/t*100}%">${fmt(b)}</i><i class="cY" style="width:${c/t*100}%"></i></div></div><div class="tot">계 ${fmt(t)}명</div>`}).join("");
+const hbars=(el,data,col)=>{const m=Math.max(...data.map(d=>d[1]));document.getElementById(el).innerHTML=data.map(([n,v,u])=>`<div class="hrow"><span>${n}</span><div class="t"><i style="width:${v/m*100}%;background:var(${col})"></i></div><b>${fmt(v)}${u||""}</b></div>`).join("")};
+hbars("directBars",[["쉼지원",3084],["회복지원",2966],["이음지원",1743],["증진지원",1645],["치유상담",826]],"--g");
+hbars("jobBars",[["돌봄·지원",44,"%"],["행정·민원",30,"%"],["현장·시설",11,"%"],["교육",10,"%"],["고객응대",5,"%"]],"--p");
+const sat=[["치유상담",[4.82,4.92,4.89]],["회복지원",[4.87,4.94,4.91]],["증진지원",[4.89,4.94,4.89]]];
+const cols=["--g","--p","--y"];
+document.getElementById("satChart").innerHTML=sat.map(([n,v])=>`<div class="gcol"><div class="gbars">${v.map((x,i)=>`<i style="height:${(x-4)/1*100}%;background:var(${cols[i]})"><span>${x.toFixed(2)}</span></i>`).join("")}</div><b>${n}</b></div>`).join("");
+document.getElementById("satChart").insertAdjacentHTML("afterend",'<p class="src" style="margin-top:4px">막대는 4.0~5.0점 구간을 확대해 보여 줍니다.</p>');
+
+const mini=(el,d)=>{const m=Math.max(...d.map(x=>x[1]));document.getElementById(el).innerHTML=d.map(([y,v])=>`<div><span>${v}%</span><i style="height:${v/m*70}%"></i><span>${y}</span></div>`).join("")};
+mini("m1",[["2019",15.4],["2023",21.4],["2025",25.7]]);
+mini("m2",[["2019",64.8],["2023",59.0],["2025",67.1]]);
+document.getElementById("m3").innerHTML=[["단순노무",15],["서비스·판매",5],["전문가·관리자",1],["사무",-17],["기능·기계조작",-19]].map(([n,v])=>`<div class="r"><span>${n}</span><div class="neg">${v<0?`<i style="width:${-v/19*100}%"></i>`:""}</div><div class="pos">${v>0?`<i style="width:${v/19*100}%"></i>`:""}</div><b>${v>0?"+":""}${v}천</b></div>`).join("");
+restore();show(1);
+}
+</script>
+</body>
+</html>
